@@ -1,0 +1,37 @@
+# Newsgroups = die "Kanäle" im Usenet, in die Uploads gepostet werden.
+# Eine pro Zeile. "a.b." wird automatisch zu "alt.binaries." erweitert.
+# Prüfen beim Provider:  python -m indexer.groups
+# Nicht existierende Gruppen (411) werden beim Scan geloggt und übersprungen.
+
+# --- Film/TV-relevante Gruppen ---
+alt.binaries.hdtv.german        # a.b.h.german
+alt.binaries.mom
+alt.binaries.ghosts
+alt.binaries.boneless
+alt.binaries.u-4all
+alt.binaries.ath
+alt.binaries.cores
+alt.binaries.bloaf
+alt.binaries.ftn
+alt.binaries.hou
+alt.binaries.x
+alt.binaries.hdtv
+alt.binaries.hdtv.x264          # a.b.h.x264
+alt.binaries.dvd
+
+# --- aus deiner ursprünglichen Liste ---
+alt.binaries.movies
+alt.binaries.tv.german
+alt.binaries.tv.deutsch
+alt.binaries.hd.ger.moviez
+
+# --- zusätzlich (bekannt für deutsche Releases) ---
+alt.binaries.town
+
+# Bewusst NICHT aktiv:
+# alt.binaries.nl        niederländisch
+# alt.binaries.erotica   Erwachseneninhalte
+# alt.binaries.pwp       Erwachseneninhalte
+# alt.binaries.games     Spiele, nicht Film/TV
+# alt.binaries.test      nur Testposts
+# a.b.d.pw               Abkürzung unklar -> "python -m indexer.groups a.b.d.pw"
